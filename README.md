@@ -1,10 +1,15 @@
-Hi, I'm Susie 👋🏾
+Hi, I'm Susan 👋🏾
 
 I'm a Web Developer focused on building responsive web applications and exploring cloud-powered solutions. I enjoy creating digital experiences with modern technologies while expanding my skills in cloud engineering and DevOps.
+
 🔭 Currently: Building projects with React, Next.js, AWS, Docker, and CI/CD workflows while growing my cloud engineering expertise.
+
 🌱 Learning: Cloud architecture, infrastructure automation, Kubernetes, and AI-powered applications.
+
 💬 Ask Me About: Web development, AWS projects, DevOps practices, and my journey web development and cloud engineering.
+
 ✨ I’m driven by curiosity, continuous learning, and using technology to build solutions that create value.
+
 ⚡ Fun fact: I love combining creativity and technology — from designing visuals to building applications.
 
 
